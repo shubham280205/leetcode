@@ -183,12 +183,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/shubham280205/leetcode/tree/master/0112-path-sum) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shubham280205/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/shubham280205/leetcode/tree/master/0112-path-sum) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shubham280205/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Binary Tree
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/shubham280205/leetcode/tree/master/0112-path-sum) |
+## Union-Find
+|  |
+| ------- |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shubham280205/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+## Graph Theory
+|  |
+| ------- |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shubham280205/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 <!---LeetCode Topics End-->
