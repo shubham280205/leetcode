@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/shubham280205/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubham280205/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/shubham280205/leetcode/tree/master/0012-integer-to-roman) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shubham280205/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shubham280205/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shubham280205/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/shubham280205/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shubham280205/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shubham280205/leetcode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/shubham280205/leetcode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/shubham280205/leetcode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/shubham280205/leetcode/tree/master/0050-powx-n) |
 | [1922-count-good-numbers](https://github.com/shubham280205/leetcode/tree/master/1922-count-good-numbers) |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubham280205/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/shubham280205/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/shubham280205/leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/shubham280205/leetcode/tree/master/0012-integer-to-roman) |
 | [0022-generate-parentheses](https://github.com/shubham280205/leetcode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/shubham280205/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shubham280205/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
