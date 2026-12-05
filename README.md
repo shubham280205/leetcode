@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/shubham280205/leetcode/tree/master/0047-permutations-ii) |
 | [0074-search-a-2d-matrix](https://github.com/shubham280205/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/shubham280205/leetcode/tree/master/0078-subsets) |
+| [0137-single-number-ii](https://github.com/shubham280205/leetcode/tree/master/0137-single-number-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shubham280205/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0875-koko-eating-bananas](https://github.com/shubham280205/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/shubham280205/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/shubham280205/leetcode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/shubham280205/leetcode/tree/master/0078-subsets) |
+| [0137-single-number-ii](https://github.com/shubham280205/leetcode/tree/master/0137-single-number-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shubham280205/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Sorting
 |  |
